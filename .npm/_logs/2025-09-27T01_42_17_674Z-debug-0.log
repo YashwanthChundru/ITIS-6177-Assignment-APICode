@@ -1,0 +1,159 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/root/server/.npmrc
+5 silly config load:file:/root/.npmrc
+6 silly config load:file:/usr/etc/npmrc
+7 verbose title npm i swagger-ui-express
+8 verbose argv "i" "swagger-ui-express"
+9 verbose logfile logs-max:10 dir:/root/.npm/_logs/2025-09-27T01_42_17_674Z-
+10 verbose logfile /root/.npm/_logs/2025-09-27T01_42_17_674Z-debug-0.log
+11 silly packumentCache heap:413663232 maxSize:103415808 maxEntrySize:51707904
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest swagger-ui-express@*
+15 silly packumentCache full:https://registry.npmjs.org/swagger-ui-express cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/swagger-ui-express 255ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/swagger-ui-express set size:undefined disposed:false
+18 silly fetch manifest express@^5.1.0
+19 silly packumentCache full:https://registry.npmjs.org/express cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/express 41ms (cache revalidated)
+21 silly packumentCache full:https://registry.npmjs.org/express set size:796269 disposed:false
+22 silly placeDep ROOT swagger-ui-express@5.0.1 OK for: server@1.0.0 want: *
+23 silly fetch manifest swagger-ui-dist@>=5.0.0
+24 silly packumentCache full:https://registry.npmjs.org/swagger-ui-dist cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/swagger-ui-dist 120ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/swagger-ui-dist set size:undefined disposed:false
+27 silly placeDep ROOT swagger-ui-dist@5.29.0 OK for: swagger-ui-express@5.0.1 want: >=5.0.0
+28 silly fetch manifest @scarf/scarf@=1.4.0
+29 silly packumentCache full:https://registry.npmjs.org/@scarf%2fscarf cache-miss
+30 http fetch GET 200 https://registry.npmjs.org/@scarf%2fscarf 73ms (cache miss)
+31 silly packumentCache full:https://registry.npmjs.org/@scarf%2fscarf set size:undefined disposed:false
+32 silly placeDep ROOT @scarf/scarf@1.4.0 OK for: swagger-ui-dist@5.29.0 want: =1.4.0
+33 silly reify moves {}
+34 silly audit bulk request {
+34 silly audit   '@apidevtools/json-schema-ref-parser': [ '9.1.2' ],
+34 silly audit   '@apidevtools/openapi-schemas': [ '2.1.0' ],
+34 silly audit   '@apidevtools/swagger-methods': [ '3.0.2' ],
+34 silly audit   '@apidevtools/swagger-parser': [ '10.0.3' ],
+34 silly audit   '@jsdevtools/ono': [ '7.1.3' ],
+34 silly audit   '@types/geojson': [ '7946.0.16' ],
+34 silly audit   '@types/json-schema': [ '7.0.15' ],
+34 silly audit   '@types/node': [ '24.5.2' ],
+34 silly audit   accepts: [ '2.0.0' ],
+34 silly audit   argparse: [ '2.0.1' ],
+34 silly audit   'balanced-match': [ '1.0.2' ],
+34 silly audit   'body-parser': [ '2.2.0' ],
+34 silly audit   'brace-expansion': [ '1.1.12' ],
+34 silly audit   bytes: [ '3.1.2' ],
+34 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+34 silly audit   'call-bound': [ '1.0.4' ],
+34 silly audit   'call-me-maybe': [ '1.0.2' ],
+34 silly audit   commander: [ '6.2.0', '9.5.0' ],
+34 silly audit   'concat-map': [ '0.0.1' ],
+34 silly audit   'content-disposition': [ '1.0.0' ],
+34 silly audit   'content-type': [ '1.0.5' ],
+34 silly audit   cookie: [ '0.7.2' ],
+34 silly audit   'cookie-signature': [ '1.2.2' ],
+34 silly audit   debug: [ '4.4.3' ],
+34 silly audit   denque: [ '2.1.0' ],
+34 silly audit   depd: [ '2.0.0' ],
+34 silly audit   doctrine: [ '3.0.0' ],
+34 silly audit   'dunder-proto': [ '1.0.1' ],
+34 silly audit   'ee-first': [ '1.1.1' ],
+34 silly audit   encodeurl: [ '2.0.0' ],
+34 silly audit   'es-define-property': [ '1.0.1' ],
+34 silly audit   'es-errors': [ '1.3.0' ],
+34 silly audit   'es-object-atoms': [ '1.1.1' ],
+34 silly audit   'escape-html': [ '1.0.3' ],
+34 silly audit   esutils: [ '2.0.3' ],
+34 silly audit   etag: [ '1.8.1' ],
+34 silly audit   express: [ '5.1.0' ],
+34 silly audit   finalhandler: [ '2.1.0' ],
+34 silly audit   forwarded: [ '0.2.0' ],
+34 silly audit   fresh: [ '2.0.0' ],
+34 silly audit   'fs.realpath': [ '1.0.0' ],
+34 silly audit   'function-bind': [ '1.1.2' ],
+34 silly audit   'get-intrinsic': [ '1.3.0' ],
+34 silly audit   'get-proto': [ '1.0.1' ],
+34 silly audit   glob: [ '7.1.6' ],
+34 silly audit   gopd: [ '1.2.0' ],
+34 silly audit   'has-symbols': [ '1.1.0' ],
+34 silly audit   hasown: [ '2.0.2' ],
+34 silly audit   'http-errors': [ '2.0.0' ],
+34 silly audit   statuses: [ '2.0.1', '2.0.2' ],
+34 silly audit   'iconv-lite': [ '0.6.3', '0.7.0' ],
+34 silly audit   inflight: [ '1.0.6' ],
+34 silly audit   inherits: [ '2.0.4' ],
+34 silly audit   'ipaddr.js': [ '1.9.1' ],
+34 silly audit   'is-promise': [ '4.0.0' ],
+34 silly audit   'js-yaml': [ '4.1.0' ],
+34 silly audit   'lodash.get': [ '4.4.2' ],
+34 silly audit   'lodash.isequal': [ '4.5.0' ],
+34 silly audit   'lodash.mergewith': [ '4.6.2' ],
+34 silly audit   'lru-cache': [ '10.4.3' ],
+34 silly audit   mariadb: [ '3.4.5' ],
+34 silly audit   'math-intrinsics': [ '1.1.0' ],
+34 silly audit   'media-typer': [ '1.1.0' ],
+34 silly audit   'merge-descriptors': [ '2.0.0' ],
+34 silly audit   'mime-db': [ '1.54.0' ],
+34 silly audit   'mime-types': [ '3.0.1' ],
+34 silly audit   minimatch: [ '3.1.2' ],
+34 silly audit   ms: [ '2.1.3' ],
+34 silly audit   negotiator: [ '1.0.0' ],
+34 silly audit   'object-inspect': [ '1.13.4' ],
+34 silly audit   'on-finished': [ '2.4.1' ],
+34 silly audit   once: [ '1.4.0' ],
+34 silly audit   'openapi-types': [ '12.1.3' ],
+34 silly audit   parseurl: [ '1.3.3' ],
+34 silly audit   'path-is-absolute': [ '1.0.1' ],
+34 silly audit   'path-to-regexp': [ '8.3.0' ],
+34 silly audit   'proxy-addr': [ '2.0.7' ],
+34 silly audit   qs: [ '6.14.0' ],
+34 silly audit   'range-parser': [ '1.2.1' ],
+34 silly audit   'raw-body': [ '3.0.1' ],
+34 silly audit   router: [ '2.2.0' ],
+34 silly audit   'safe-buffer': [ '5.2.1' ],
+34 silly audit   'safer-buffer': [ '2.1.2' ],
+34 silly audit   send: [ '1.2.0' ],
+34 silly audit   'serve-static': [ '2.2.0' ],
+34 silly audit   setprototypeof: [ '1.2.0' ],
+34 silly audit   'side-channel': [ '1.1.0' ],
+34 silly audit   'side-channel-list': [ '1.0.0' ],
+34 silly audit   'side-channel-map': [ '1.0.1' ],
+34 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+34 silly audit   'swagger-jsdoc': [ '6.2.8' ],
+34 silly audit   'swagger-parser': [ '10.0.3' ],
+34 silly audit   toidentifier: [ '1.0.1' ],
+34 silly audit   'type-is': [ '2.0.1' ],
+34 silly audit   'undici-types': [ '7.12.0' ],
+34 silly audit   unpipe: [ '1.0.0' ],
+34 silly audit   validator: [ '13.15.15' ],
+34 silly audit   vary: [ '1.1.2' ],
+34 silly audit   wrappy: [ '1.0.2' ],
+34 silly audit   yaml: [ '2.0.0-1' ],
+34 silly audit   'z-schema': [ '5.0.5' ],
+34 silly audit   'swagger-ui-express': [ '5.0.1' ],
+34 silly audit   'swagger-ui-dist': [ '5.29.0' ],
+34 silly audit   '@scarf/scarf': [ '1.4.0' ]
+34 silly audit }
+35 silly tarball no local data for @scarf/scarf@https://registry.npmjs.org/@scarf/scarf/-/scarf-1.4.0.tgz. Extracting by manifest.
+36 silly tarball no local data for swagger-ui-express@https://registry.npmjs.org/swagger-ui-express/-/swagger-ui-express-5.0.1.tgz. Extracting by manifest.
+37 silly tarball no local data for swagger-ui-dist@https://registry.npmjs.org/swagger-ui-dist/-/swagger-ui-dist-5.29.0.tgz. Extracting by manifest.
+38 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 178ms
+39 silly audit report {}
+40 http fetch GET 200 https://registry.npmjs.org/swagger-ui-express/-/swagger-ui-express-5.0.1.tgz 203ms (cache miss)
+41 http fetch GET 200 https://registry.npmjs.org/@scarf/scarf/-/scarf-1.4.0.tgz 212ms (cache miss)
+42 http fetch GET 200 https://registry.npmjs.org/swagger-ui-dist/-/swagger-ui-dist-5.29.0.tgz 508ms (cache miss)
+43 info run @scarf/scarf@1.4.0 postinstall node_modules/@scarf/scarf node ./report.js
+44 info run @scarf/scarf@1.4.0 postinstall { code: 0, signal: null }
+45 silly ADD node_modules/@scarf/scarf
+46 silly ADD node_modules/swagger-ui-dist
+47 silly ADD node_modules/swagger-ui-express
+48 verbose cwd /root/server
+49 verbose os Linux 5.14.0-605.el9.x86_64
+50 verbose node v18.20.8
+51 verbose npm  v10.8.2
+52 verbose exit 0
+53 info ok

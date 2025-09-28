@@ -1,0 +1,20 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/root/server/.npmrc
+5 silly config load:file:/root/.npmrc
+6 silly config load:file:/usr/etc/npmrc
+7 verbose title npm ls @scarf/scarf
+8 verbose argv "ls" "@scarf/scarf" "--json" "--long"
+9 verbose logfile logs-max:10 dir:/root/.npm/_logs/2025-09-27T01_42_19_873Z-
+10 verbose logfile /root/.npm/_logs/2025-09-27T01_42_19_873Z-debug-0.log
+11 silly packumentCache heap:413663232 maxSize:103415808 maxEntrySize:51707904
+12 silly logfile done cleaning log files
+13 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+14 verbose cwd /root/server
+15 verbose os Linux 5.14.0-605.el9.x86_64
+16 verbose node v18.20.8
+17 verbose npm  v10.8.2
+18 verbose exit 0
+19 info ok

@@ -1,0 +1,147 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/root/server/.npmrc
+5 silly config load:file:/root/.npmrc
+6 silly config load:file:/usr/etc/npmrc
+7 verbose title npm i cors
+8 verbose argv "i" "cors"
+9 verbose logfile logs-max:10 dir:/root/.npm/_logs/2025-09-27T01_43_33_334Z-
+10 verbose logfile /root/.npm/_logs/2025-09-27T01_43_33_334Z-debug-0.log
+11 silly packumentCache heap:413663232 maxSize:103415808 maxEntrySize:51707904
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest cors@*
+15 silly packumentCache full:https://registry.npmjs.org/cors cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/cors 223ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/cors set size:undefined disposed:false
+18 silly placeDep ROOT cors@2.8.5 OK for: server@1.0.0 want: *
+19 silly fetch manifest object-assign@^4
+20 silly packumentCache full:https://registry.npmjs.org/object-assign cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/object-assign 35ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/object-assign set size:undefined disposed:false
+23 silly placeDep ROOT object-assign@4.1.1 OK for: cors@2.8.5 want: ^4
+24 silly reify moves {}
+25 silly audit bulk request {
+25 silly audit   '@apidevtools/json-schema-ref-parser': [ '9.1.2' ],
+25 silly audit   '@apidevtools/openapi-schemas': [ '2.1.0' ],
+25 silly audit   '@apidevtools/swagger-methods': [ '3.0.2' ],
+25 silly audit   '@apidevtools/swagger-parser': [ '10.0.3' ],
+25 silly audit   '@jsdevtools/ono': [ '7.1.3' ],
+25 silly audit   '@scarf/scarf': [ '1.4.0' ],
+25 silly audit   '@types/geojson': [ '7946.0.16' ],
+25 silly audit   '@types/json-schema': [ '7.0.15' ],
+25 silly audit   '@types/node': [ '24.5.2' ],
+25 silly audit   accepts: [ '2.0.0' ],
+25 silly audit   argparse: [ '2.0.1' ],
+25 silly audit   'balanced-match': [ '1.0.2' ],
+25 silly audit   'body-parser': [ '2.2.0' ],
+25 silly audit   'brace-expansion': [ '1.1.12' ],
+25 silly audit   bytes: [ '3.1.2' ],
+25 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+25 silly audit   'call-bound': [ '1.0.4' ],
+25 silly audit   'call-me-maybe': [ '1.0.2' ],
+25 silly audit   commander: [ '6.2.0', '9.5.0' ],
+25 silly audit   'concat-map': [ '0.0.1' ],
+25 silly audit   'content-disposition': [ '1.0.0' ],
+25 silly audit   'content-type': [ '1.0.5' ],
+25 silly audit   cookie: [ '0.7.2' ],
+25 silly audit   'cookie-signature': [ '1.2.2' ],
+25 silly audit   debug: [ '4.4.3' ],
+25 silly audit   denque: [ '2.1.0' ],
+25 silly audit   depd: [ '2.0.0' ],
+25 silly audit   doctrine: [ '3.0.0' ],
+25 silly audit   'dunder-proto': [ '1.0.1' ],
+25 silly audit   'ee-first': [ '1.1.1' ],
+25 silly audit   encodeurl: [ '2.0.0' ],
+25 silly audit   'es-define-property': [ '1.0.1' ],
+25 silly audit   'es-errors': [ '1.3.0' ],
+25 silly audit   'es-object-atoms': [ '1.1.1' ],
+25 silly audit   'escape-html': [ '1.0.3' ],
+25 silly audit   esutils: [ '2.0.3' ],
+25 silly audit   etag: [ '1.8.1' ],
+25 silly audit   express: [ '5.1.0' ],
+25 silly audit   finalhandler: [ '2.1.0' ],
+25 silly audit   forwarded: [ '0.2.0' ],
+25 silly audit   fresh: [ '2.0.0' ],
+25 silly audit   'fs.realpath': [ '1.0.0' ],
+25 silly audit   'function-bind': [ '1.1.2' ],
+25 silly audit   'get-intrinsic': [ '1.3.0' ],
+25 silly audit   'get-proto': [ '1.0.1' ],
+25 silly audit   glob: [ '7.1.6' ],
+25 silly audit   gopd: [ '1.2.0' ],
+25 silly audit   'has-symbols': [ '1.1.0' ],
+25 silly audit   hasown: [ '2.0.2' ],
+25 silly audit   'http-errors': [ '2.0.0' ],
+25 silly audit   statuses: [ '2.0.1', '2.0.2' ],
+25 silly audit   'iconv-lite': [ '0.6.3', '0.7.0' ],
+25 silly audit   inflight: [ '1.0.6' ],
+25 silly audit   inherits: [ '2.0.4' ],
+25 silly audit   'ipaddr.js': [ '1.9.1' ],
+25 silly audit   'is-promise': [ '4.0.0' ],
+25 silly audit   'js-yaml': [ '4.1.0' ],
+25 silly audit   'lodash.get': [ '4.4.2' ],
+25 silly audit   'lodash.isequal': [ '4.5.0' ],
+25 silly audit   'lodash.mergewith': [ '4.6.2' ],
+25 silly audit   'lru-cache': [ '10.4.3' ],
+25 silly audit   mariadb: [ '3.4.5' ],
+25 silly audit   'math-intrinsics': [ '1.1.0' ],
+25 silly audit   'media-typer': [ '1.1.0' ],
+25 silly audit   'merge-descriptors': [ '2.0.0' ],
+25 silly audit   'mime-db': [ '1.54.0' ],
+25 silly audit   'mime-types': [ '3.0.1' ],
+25 silly audit   minimatch: [ '3.1.2' ],
+25 silly audit   ms: [ '2.1.3' ],
+25 silly audit   negotiator: [ '1.0.0' ],
+25 silly audit   'object-inspect': [ '1.13.4' ],
+25 silly audit   'on-finished': [ '2.4.1' ],
+25 silly audit   once: [ '1.4.0' ],
+25 silly audit   'openapi-types': [ '12.1.3' ],
+25 silly audit   parseurl: [ '1.3.3' ],
+25 silly audit   'path-is-absolute': [ '1.0.1' ],
+25 silly audit   'path-to-regexp': [ '8.3.0' ],
+25 silly audit   'proxy-addr': [ '2.0.7' ],
+25 silly audit   qs: [ '6.14.0' ],
+25 silly audit   'range-parser': [ '1.2.1' ],
+25 silly audit   'raw-body': [ '3.0.1' ],
+25 silly audit   router: [ '2.2.0' ],
+25 silly audit   'safe-buffer': [ '5.2.1' ],
+25 silly audit   'safer-buffer': [ '2.1.2' ],
+25 silly audit   send: [ '1.2.0' ],
+25 silly audit   'serve-static': [ '2.2.0' ],
+25 silly audit   setprototypeof: [ '1.2.0' ],
+25 silly audit   'side-channel': [ '1.1.0' ],
+25 silly audit   'side-channel-list': [ '1.0.0' ],
+25 silly audit   'side-channel-map': [ '1.0.1' ],
+25 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+25 silly audit   'swagger-jsdoc': [ '6.2.8' ],
+25 silly audit   'swagger-parser': [ '10.0.3' ],
+25 silly audit   'swagger-ui-dist': [ '5.29.0' ],
+25 silly audit   'swagger-ui-express': [ '5.0.1' ],
+25 silly audit   toidentifier: [ '1.0.1' ],
+25 silly audit   'type-is': [ '2.0.1' ],
+25 silly audit   'undici-types': [ '7.12.0' ],
+25 silly audit   unpipe: [ '1.0.0' ],
+25 silly audit   validator: [ '13.15.15' ],
+25 silly audit   vary: [ '1.1.2' ],
+25 silly audit   wrappy: [ '1.0.2' ],
+25 silly audit   yaml: [ '2.0.0-1' ],
+25 silly audit   'z-schema': [ '5.0.5' ],
+25 silly audit   cors: [ '2.8.5' ],
+25 silly audit   'object-assign': [ '4.1.1' ]
+25 silly audit }
+26 silly tarball no local data for object-assign@https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz. Extracting by manifest.
+27 silly tarball no local data for cors@https://registry.npmjs.org/cors/-/cors-2.8.5.tgz. Extracting by manifest.
+28 http fetch GET 200 https://registry.npmjs.org/cors/-/cors-2.8.5.tgz 88ms (cache miss)
+29 http fetch GET 200 https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz 91ms (cache miss)
+30 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 304ms
+31 silly audit report {}
+32 silly ADD node_modules/object-assign
+33 silly ADD node_modules/cors
+34 verbose cwd /root/server
+35 verbose os Linux 5.14.0-605.el9.x86_64
+36 verbose node v18.20.8
+37 verbose npm  v10.8.2
+38 verbose exit 0
+39 info ok
