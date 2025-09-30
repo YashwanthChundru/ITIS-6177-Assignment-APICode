@@ -324,7 +324,7 @@ app.patch('/customer/:custId', async (req, res) => {
 app.post('/foods', async (req, res) => {   
 					 let conn;   
 					 try {     
-						const itemId = isLen(req.body?.itemId,6);     
+						const itemId = clean(req.body?.itemId,6);     
 					        const itemName = clean(req.body?.itemName);     
 					        const itemUnit = clean(req.body?.itemUnit);     
 			                        const companyId = req.body?.companyId ? isLen(req.body.companyId,6) : null;      
