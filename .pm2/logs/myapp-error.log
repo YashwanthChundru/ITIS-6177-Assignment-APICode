@@ -1,0 +1,9 @@
+Here's the report: 
+
+
+ Error in /root/server/server.js :
+YAMLSemanticError: Nested mappings are not allowed in compact mappings at line 29, column 24:
+
+              example: Missing query parameter: keyword  
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…
+

@@ -1,7 +1,10 @@
 const express = require('express'); 
 const app = express(); 
 const port = 3000;
+const axios = require('axios'); 
+require('dotenv').config();
 
+const FUNCTION_URL = process.env.FUNCTION_URL;
 const clean = (v) => String(v ?? '').replace(/[\r\n\t]/g, '').trim(); 
 const digitsOnly = (v) => clean(v).replace(/\D+/g, ''); 
 const isLen = (s, max) => clean(s).length > 0 && clean(s).length <= max; 
@@ -36,6 +39,60 @@ const pool = mariadb.createPool({
 	database: 'sample', 
 	port: 3306, 
 	connectionLimit: 5 
+});
+
+/**  
+* @swagger  
+* /say:  
+*   get:  
+*     summary: Say something with your name  
+*     description: >  
+*       Forwards the query parameter `keyword` to the Lambda function.  
+*       Returns a plain text response like `"Yashwanth says hello"`.  
+*     parameters:  
+*       - in: query  
+*         name: keyword  
+*         required: true  
+*         schema:  
+*           type: string  
+*         description: The word or phrase you want the function to say.  
+*         example: hello  
+*     responses:  
+*       200:  
+*         description: Successful response with your name and keyword  
+*         content:  
+*           text/plain:  
+*             schema:  
+*               type: string  
+*               example: Yashwanth says hello  
+*       400:  
+*         description: Missing query parameter  
+*         content:  
+*           text/plain:  
+*             schema:  
+*               type: string  
+*               example: Missing query parameter: keyword  
+*       502:  
+*         description: Error calling function  
+*         content:  
+*           text/plain:  
+*             schema:  
+*               type: string  
+*               example: Error calling function  
+*/
+app.get('/say', async (req, res) => {   
+					const keyword = req.query.keyword;   
+					if (!keyword) {     
+							return res.status(400).type('text/plain').send('Missing query parameter: keyword');   
+						      }   
+					try {     
+						const r = await axios.get(FUNCTION_URL, { params: { keyword }, timeout: 5000 });     
+					        res.status(200).type('text/plain').send(r.data);   
+   					    } 
+	                                catch (err) {     
+						   	const code = err.response?.status || 502;     
+							res.status(code).type('text/plain').send('Error calling function');   
+						    } 
 });
 
 /**  
@@ -324,7 +381,7 @@ app.patch('/customer/:custId', async (req, res) => {
 app.post('/foods', async (req, res) => {   
 					 let conn;   
 					 try {     
-						const itemId = isLen(req.body?.itemId,6);     
+						const itemId = clean(req.body?.itemId,6);     
 					        const itemName = clean(req.body?.itemName);     
 					        const itemUnit = clean(req.body?.itemUnit);     
 			                        const companyId = req.body?.companyId ? isLen(req.body.companyId,6) : null;      
